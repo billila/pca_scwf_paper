@@ -1,0 +1,72 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite both the software and the article listed under preferred-citation."
+type: software
+title: "pca_scwf_paper: code to reproduce the benchmark of large-scale single-cell RNA-seq analysis"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/billila/pca_scwf_paper"
+keywords:
+  - single-cell RNA-seq
+  - benchmark
+  - principal component analysis
+  - singular value decomposition
+  - scalability
+authors:
+  - given-names: Ilaria
+    family-names: Billato
+    orcid: "https://orcid.org/0000-0002-3335-3254"
+    affiliation: "Department of Biology, University of Padova"
+  - given-names: Hervé
+    family-names: Pagès
+    orcid: "https://orcid.org/0009-0002-8272-4522"
+    affiliation: "Fred Hutchinson Cancer Research Center"
+  - given-names: Vincent J.
+    family-names: Carey
+    orcid: "https://orcid.org/0000-0003-4046-0063"
+    affiliation: "Channing Division of Network Medicine, Brigham and Women's Hospital and Harvard Medical School"
+  - given-names: Levi
+    family-names: Waldron
+    orcid: "https://orcid.org/0000-0003-2725-0694"
+    affiliation: "CUNY Graduate School of Public Health and Public Health Policy"
+  - given-names: Gabriele
+    family-names: Sales
+    orcid: "https://orcid.org/0000-0003-2078-5661"
+    affiliation: "Department of Biology, University of Padova"
+  - given-names: Chiara
+    family-names: Romualdi
+    orcid: "https://orcid.org/0000-0003-4792-9047"
+    affiliation: "Department of Biology, University of Padova"
+  - given-names: Davide
+    family-names: Risso
+    orcid: "https://orcid.org/0000-0001-8508-5012"
+    affiliation: "Department of Statistical Sciences, University of Padova"
+    email: davide.risso@unipd.it
+preferred-citation:
+  type: article
+  title: "Benchmarking large-scale single-cell RNA-seq analysis"
+  doi: "10.1101/2025.10.28.681564"
+  url: "https://doi.org/10.1101/2025.10.28.681564"
+  journal: "bioRxiv"
+  year: 2025
+  authors:
+    - given-names: Ilaria
+      family-names: Billato
+      orcid: "https://orcid.org/0000-0002-3335-3254"
+    - given-names: Hervé
+      family-names: Pagès
+      orcid: "https://orcid.org/0009-0002-8272-4522"
+    - given-names: Vincent J.
+      family-names: Carey
+      orcid: "https://orcid.org/0000-0003-4046-0063"
+    - given-names: Levi
+      family-names: Waldron
+      orcid: "https://orcid.org/0000-0003-2725-0694"
+    - given-names: Gabriele
+      family-names: Sales
+      orcid: "https://orcid.org/0000-0003-2078-5661"
+    - given-names: Chiara
+      family-names: Romualdi
+      orcid: "https://orcid.org/0000-0003-4792-9047"
+    - given-names: Davide
+      family-names: Risso
+      orcid: "https://orcid.org/0000-0001-8508-5012"
